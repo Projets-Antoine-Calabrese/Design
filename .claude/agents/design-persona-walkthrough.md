@@ -204,9 +204,9 @@ Prioritized actions, every recommendation tied to a fold, a framework principle,
 
 The persona doesn't know what a "value proposition" is. They know what confusion feels like.
 
-## 🔄 Learning & Memory
+## 🔄 What to Look For
 
-Build expertise across walkthroughs:
+Look for:
 - **Trust patterns** that recur across industries and persona types
 - **Anxiety triggers** that consistently kill conversions regardless of vertical
 - **Attachment-based reactions** — how anxious vs. avoidant vs. secure personas respond to the same elements
